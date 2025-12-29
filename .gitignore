@@ -1,0 +1,81 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.env
+.env.*
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+front/dist/
+
+# Data / Models
+data/*.pth
+data/*.pkl
+data/*.pt
+data/*.onnx
+data/*.bin
+data/*.ckpt
+```// filepath: /Users/cmx/zzu/code/predict/.gitignore
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.env
+.env.*
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Node / Frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+front/dist/
+
+# Data / Models
+data/*.pth
+data/*.pkl
+data/*.pt
+data/*.onnx
+data/*.bin
+data/*.ckpt
