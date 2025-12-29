@@ -24,7 +24,7 @@ class LinearPredictor:
         Raises:
             ValueError: If inputs are invalid
         """
-        if not x_values or not y_values:
+        if len(x_values) == 0 or len(y_values) == 0:
             raise ValueError("Input lists cannot be empty")
         
         if len(x_values) != len(y_values):
@@ -36,9 +36,14 @@ class LinearPredictor:
         x_mean = sum(x_values) / n
         y_mean = sum(y_values) / n
         
-        # Calculate slope and intercept
-        numerator = sum((x_values[i] - x_mean) * (y_values[i] - y_mean) for i in range(n))
-        denominator = sum((x_values[i] - x_mean) ** 2 for i in range(n))
+        # Calculate slope and intercept in a single pass
+        numerator = 0
+        denominator = 0
+        for i in range(n):
+            x_diff = x_values[i] - x_mean
+            y_diff = y_values[i] - y_mean
+            numerator += x_diff * y_diff
+            denominator += x_diff ** 2
         
         if denominator == 0:
             raise ValueError("Cannot fit line - all x values are the same")
